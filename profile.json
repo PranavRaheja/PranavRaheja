@@ -1,0 +1,61 @@
+{
+  "name": "pranav raheja",
+  "tagline": "offensive security · cloud security · ai security · master's in cybersecurity @ utsa",
+  "coords": "30.2672° N, 97.7431° W",
+  "location": "austin, tx",
+  "tools": {
+    "ai security": [
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Ollama",
+      "AgentDojo",
+      "Direct/Indirect Prompt Injection",
+      "LLM Tool-Call Security"
+    ],
+    "security": [
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus",
+      "Nmap",
+      "Splunk (SPL)",
+      "MITRE ATT&CK",
+      "NIST"
+    ],
+    "cloud": [
+      "AWS",
+      "Terraform",
+      "Proxmox",
+      "VLANs"
+    ],
+    "aws services": [
+      "IAM",
+      "STS",
+      "VPC",
+      "EC2",
+      "S3",
+      "Lambda",
+      "Step Functions",
+      "DynamoDB",
+      "RDS",
+      "KMS",
+      "CloudTrail",
+      "Security Hub",
+      "SQS",
+      "EventBridge"
+    ],
+    "code": [
+      "Python",
+      "Bash",
+      "PowerShell",
+      "C/C++",
+      "JavaScript",
+      "SQL",
+      "PHP"
+    ]
+  },
+  "certs": [
+    "CompTIA Security+"
+  ]
+}

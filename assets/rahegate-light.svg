@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="256" viewBox="0 0 840 256">
+<style>
+.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace;} .s{font-family:'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'DejaVu Serif', serif;} .n{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif;}
+.fg{fill:#1f2328;} .mu{fill:#656d76;} .ac{fill:#cf222e;} .ok{fill:#1a7f37;}
+@keyframes r0{0%,2.3%{stroke:#d0d7de}3.3%,13.3%{stroke:#cf222e}14.3%,100%{stroke:#d0d7de}}.r0{animation:r0 12.0s ease-in-out infinite;}@keyframes r1{0%,12.3%{stroke:#d0d7de}13.3%,23.3%{stroke:#cf222e}24.3%,100%{stroke:#d0d7de}}.r1{animation:r1 12.0s ease-in-out infinite;}@keyframes r2{0%,22.3%{stroke:#d0d7de}23.3%,53.3%{stroke:#cf222e}54.3%,100%{stroke:#d0d7de}}.r2{animation:r2 12.0s ease-in-out infinite;}@keyframes r3{0%,52.3%{stroke:#d0d7de}53.3%,63.3%{stroke:#cf222e}64.3%,100%{stroke:#d0d7de}}.r3{animation:r3 12.0s ease-in-out infinite;}@keyframes r4{0%,62.3%{stroke:#d0d7de}63.3%,73.3%{stroke:#cf222e}74.3%,100%{stroke:#d0d7de}}.r4{animation:r4 12.0s ease-in-out infinite;}@keyframes r5{0%,72.3%{stroke:#d0d7de}73.3%,88.3%{stroke:#cf222e}89.3%,100%{stroke:#d0d7de}}.r5{animation:r5 12.0s ease-in-out infinite;}@keyframes rdot{0%{transform:translateX(69px);opacity:0}3.3%{transform:translateX(69px);opacity:1}9.3%{transform:translateX(69px);opacity:1}13.3%{transform:translateX(192px);opacity:1}19.3%{transform:translateX(192px);opacity:1}23.3%{transform:translateX(320px);opacity:1}49.3%{transform:translateX(320px);opacity:1}53.3%{transform:translateX(448px);opacity:1}59.3%{transform:translateX(448px);opacity:1}63.3%{transform:translateX(572px);opacity:1}69.3%{transform:translateX(572px);opacity:1}73.3%{transform:translateX(678px);opacity:1}84.3%{transform:translateX(678px);opacity:1}94%,100%{transform:translateX(678px);opacity:0}}.rdot{animation:rdot 12.0s ease-in-out infinite;}@keyframes st0{0%,3.3%{opacity:0}4.3%,22.5%{opacity:1}23.5%,100%{opacity:0}}.st0{opacity:0;animation:st0 12.0s linear infinite;}@keyframes st1{0%,23.3%{opacity:0}24.3%,52.5%{opacity:1}53.5%,100%{opacity:0}}.st1{opacity:0;animation:st1 12.0s linear infinite;}@keyframes st2{0%,53.3%{opacity:0}54.3%,72.5%{opacity:1}73.5%,100%{opacity:0}}.st2{opacity:0;animation:st2 12.0s linear infinite;}@keyframes st3{0%,73.3%{opacity:0}74.3%,93.3%{opacity:1}94.3%,100%{opacity:0}}.st3{opacity:0;animation:st3 12.0s linear infinite;}
+</style>
+<rect x="1" y="1" width="838" height="254" rx="10" fill="none" stroke="#d0d7de"/>
+<text class="s fg" x="28" y="52" font-size="30">rahegate</text>
+<text class="m mu" x="166.0" y="50" font-size="12">python · terraform · aws</text>
+<text class="m mu" x="812" y="50" font-size="12" text-anchor="end">repo ↗</text>
+<text class="n fg" x="28" y="84" font-size="14">multi-account aws security detection and cloudtrail analytics.</text>
+<text class="n fg" x="28" y="105" font-size="14">remediation runs only after a human approves the exact change, then gets verified and logged.</text>
+<rect class="r0" x="28" y="140.0" width="82" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="69.0" y="158" font-size="12" text-anchor="middle">detect</text>
+<line x1="116" y1="154" x2="132" y2="154" stroke="#d0d7de"/>
+<rect class="r1" x="138" y="140.0" width="109" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="192.5" y="158" font-size="12" text-anchor="middle">preflight</text>
+<line x1="253" y1="154" x2="269" y2="154" stroke="#d0d7de"/>
+<rect class="r2" x="275" y="140.0" width="91" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="320.5" y="158" font-size="12" text-anchor="middle">approve</text>
+<line x1="372" y1="154" x2="388" y2="154" stroke="#d0d7de"/>
+<rect class="r3" x="394" y="140.0" width="109" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="448.5" y="158" font-size="12" text-anchor="middle">remediate</text>
+<line x1="509" y1="154" x2="525" y2="154" stroke="#d0d7de"/>
+<rect class="r4" x="531" y="140.0" width="82" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="572.0" y="158" font-size="12" text-anchor="middle">verify</text>
+<line x1="619" y1="154" x2="635" y2="154" stroke="#d0d7de"/>
+<rect class="r5" x="641" y="140.0" width="73" height="28" rx="6" fill="none" stroke="#d0d7de"/><text class="m fg" x="677.5" y="158" font-size="12" text-anchor="middle">audit</text>
+<circle class="rdot" cx="0" cy="178" r="3.5" fill="#1a7f37"/>
+<text class="m mu st0" x="28" y="206" font-size="12.5">&gt; S3_PAB_INCOMPLETE in a workload account. running preflight checks...</text>
+<text class="m ac st1" x="28" y="206" font-size="12.5">&gt; waiting for a human to approve. nothing changes until then.</text>
+<text class="m ok st2" x="28" y="206" font-size="12.5">&gt; approved. PutBucketPublicAccessBlock on the listed bucket only.</text>
+<text class="m ok st3" x="28" y="206" font-size="12.5">&gt; verified by a separate read-only role. audit record locked in s3.</text>
+<text class="m mu" x="28" y="232" font-size="12">step functions · dynamodb · s3 object lock · eventbridge · checkov</text>
+</svg>
